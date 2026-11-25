@@ -677,7 +677,7 @@ def execution_block(p):
     for w in p['weeks']:
         lines += [f'### W{w["n"]} · Day {w["days"]}（{w["start"]}—{w["end"]}）· {w["title"]}', '',
                   '| 截止日 | 轨道 / ID | 动作 | 验收产出 |', '|---|---|---|---|']
-        for t in w['tasks']:
+        for t in sorted(w['tasks'], key=lambda x: (x['dueDate'], x['scheduledDate'], natural_id_key(x['id']))):
             lines.append(f'| {t["dueDate"]} | {p["tracks"][t["track"]]} `{t["id"]}` | {safe_md(t["text"])}{"（可暂停 / 条件执行）" if t.get("optional") else ""} | {safe_md(t["output"])} |')
         if w.get('warn'):
             lines += ['', '> ' + w['warn']]
