@@ -221,11 +221,11 @@
     "totalWeeks": 14,
     "planSource": "progress/plan90.json",
     "stateOwner": "progress/plan90.json",
-    "updated": "2026-11-25T23:43:58+08:00",
+    "updated": "2026-12-01T00:15:27+08:00",
     "day90": "2026-12-05",
     "end": "2026-12-13",
     "timezone": "Asia/Shanghai",
-    "revision": 393,
+    "revision": 411,
     "calendarNote": "90 天是目标窗口；保留 14 周 / 98 天含缓冲与收尾，不把 Day 98 叫 Day 90。"
   },
   "tracks": {
@@ -1521,27 +1521,29 @@
           "id": "11-4",
           "track": "equip",
           "text": "故障库 30 条 / 术语表 60 词",
-          "done": false,
+          "done": true,
           "note": "本项已大半达标：术语表 61 已超 60 词要求，只剩故障 27 到 30 三条；用 fault add 逐条补，不整块占一天\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05",
           "scheduledDate": "2026-11-29",
           "dueDate": "2026-11-29",
           "output": "真实故障 30 条；术语 60 词",
           "optional": false,
-          "completedOn": null,
+          "completedOn": "2026-11-27",
           "evidence": []
         },
         {
           "id": "11-5",
           "track": "pub",
           "text": "commit 半成品（允许发半成品，这是反完美的训练）",
-          "done": false,
-          "note": "可与 12-6 合并为一次 commit：歌词 / 人声 / 编曲半成品说明 + 封面，同一次留言提交，不拆两次\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05",
+          "done": true,
+          "note": "可与 12-6 合并为一次 commit：歌词 / 人声 / 编曲半成品说明 + 封面，同一次留言提交，不拆两次\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n半成品说明已提交：20 小节（intro 4 + 动机 8 + 后段 8）、轨道清单、短板与下一步；封面 commit 12-6 另作一次",
           "scheduledDate": "2026-11-26",
           "dueDate": "2026-11-26",
           "output": "可公开的半成品说明版本",
           "optional": false,
-          "completedOn": null,
-          "evidence": []
+          "completedOn": "2026-11-26",
+          "evidence": [
+            "commit feac418 · music-log/03-buhaore/notes.md"
+          ]
         },
         {
           "id": "11-6",
@@ -1577,21 +1579,21 @@
           "id": "13-0",
           "track": "sound",
           "text": "最后混音 + 导出 + notes.md",
-          "done": false,
-          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05",
-          "scheduledDate": "2026-11-28",
-          "dueDate": "2026-11-28",
+          "done": true,
+          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：11-28 当天没时间，本人确认顺延到 11-29\n混音完成、已导出；notes.md 该段尚未补完（11-29）",
+          "scheduledDate": "2026-11-29",
+          "dueDate": "2026-11-29",
           "output": "歌 #3 工程、导出音频、notes.md ≥100 字",
           "optional": false,
-          "completedOn": null,
+          "completedOn": "2026-11-29",
           "evidence": [],
           "dependsOn": [
             "12-0"
           ]
         }
       ],
-      "title": "编曲、封面、视频与字幕",
-      "note": "【承接 W11 顺延 2026-11-18】12-0 编曲 + 11-5 commit（11-26）、13-0 混音导出（11-28）、11-4 故障库 + 11-6 可选（11-29）；11-25 空出来做夜班后的回归日。11-3 人声留在 11-19，12-3 字幕、12-1 封面 + 12-6 commit 移到 11-30，12-2 视频移到 12-02（截止 12-04）。Day 90 = 12-05 不动。"
+      "title": "编曲、封面、视频",
+      "note": "【承接 W11 顺延 2026-11-18】12-0 编曲 + 11-5 commit（11-26）、13-0 混音导出（11-28）、11-4 故障库 + 11-6 可选（11-29）；11-25 空出来做夜班后的回归日。11-3 人声留在 11-19，12-3 字幕、12-1 封面 + 12-6 commit 移到 11-30，12-2 视频移到 12-02（截止 12-04）。Day 90 = 12-05 不动。\n【本周做到】12-0 编曲、11-5 commit、13-0 混音导出闭环（−15.7 LUFS、44 秒成曲）；W12 完成 4/5，只剩 11-6 可选未做。\n【卡在哪】11-28 没时间，13-0 顺延一天；混音没走参考曲 A/B、EQ 与压缩全自动；最大短板仍是主旋律跟主题、内容不搭，混音修不了。\n【关于自己】夜班后用最低剂量收尾两次，主线没断；好听元素清单 27 天没新增。\n【下周唯一大事】13-2 歌 #3 公开发布（12-04）。"
     },
     {
       "n": 13,
@@ -1605,21 +1607,21 @@
           "id": "12-1",
           "track": "sound",
           "text": "封面：ComfyUI（MOSS-Image 出带字版 / Qwen-Image-2.1 修图）",
-          "done": false,
-          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n前置：方向与视觉以 music-log/03-buhaore/brief.md 为准（C 江湖毒舌，A 小调五声，人设=和气但不吃亏的茶馆掌柜；纸底木刻/年画一套主轴，不走夜景写实）。\n先出 4 张 16:9 无字候选定构图，再让 MOSS-Image 直接出带字版（字错用 Qwen-Image-2.1 局部改，退路是无字版后期叠字）；1:1 用 Qwen-Image-2.1 扩图派生，9:16 按竖版重生成。\n进展 2026-11-09：封面候选已出（纸底木刻风），未定稿；下一步从候选里挑最标准的一张存 _refs/ref-master.png 当母版。\n进展 2026-11-09：母版已定并存为 images/_refs/ref-master.png（即 cover-c）；后续 6 张歌词图 + 4 张空镜以它为参考图出一致风格。\n重排原因：拆峰：夜班前移后 W11 单周 7 项硬任务过挤；封面母版 11-09 已定，定稿与出图移到 11-23（仍在 11-24 硬截止前）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：11-3回11-19白天（SV不扰民）、12-1与12-6移到11-30给W12减负",
+          "done": true,
+          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n前置：方向与视觉以 music-log/03-buhaore/brief.md 为准（C 江湖毒舌，A 小调五声，人设=和气但不吃亏的茶馆掌柜；纸底木刻/年画一套主轴，不走夜景写实）。\n先出 4 张 16:9 无字候选定构图，再让 MOSS-Image 直接出带字版（字错用 Qwen-Image-2.1 局部改，退路是无字版后期叠字）；1:1 用 Qwen-Image-2.1 扩图派生，9:16 按竖版重生成。\n进展 2026-11-09：封面候选已出（纸底木刻风），未定稿；下一步从候选里挑最标准的一张存 _refs/ref-master.png 当母版。\n进展 2026-11-09：母版已定并存为 images/_refs/ref-master.png（即 cover-c）；后续 6 张歌词图 + 4 张空镜以它为参考图出一致风格。\n重排原因：拆峰：夜班前移后 W11 单周 7 项硬任务过挤；封面母版 11-09 已定，定稿与出图移到 11-23（仍在 11-24 硬截止前）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：11-3回11-19白天（SV不扰民）、12-1与12-6移到11-30给W12减负\n封面文字 2026-11-30 定：主标「不好惹」（全片最大）+ 右下署名「何念生」，不加副标；位置右侧米白留白区，不叠第二枚印章；带字版删掉负词里的文字禁令与 no text\n封面字 2026-11-30 更正：不写「不好惹」主标，母版右下印章「不惹」即封面唯一字层（原位、不改字、不缩），右侧留白留画面，右下只加细楷署名「何念生」；理由：印章大字重复同一句话且抢焦点。带字版只用 Qwen 局部加 3 字署名，出错风险最低。\n封面定稿：1920×1080，母版构图 + 右下细楷署名「何念生」（3 字无误）；不写主标、印章原样当唯一字层",
           "scheduledDate": "2026-11-30",
           "dueDate": "2026-11-30",
           "output": "封面图片",
           "optional": false,
-          "completedOn": null,
+          "completedOn": "2026-12-01",
           "evidence": []
         },
         {
           "id": "12-2",
           "track": "sound",
-          "text": "视频：JIZURA 黑底导出 + 剪映滤色垫图（kdenlive 不用装）",
+          "text": "视频：JIZURA 黑底导出（含歌词时间戳对齐）+ 剪映滤色垫图（kdenlive 不用装）",
           "done": false,
-          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：12-2移回12-02归W13、12-3移到11-30，避免W12跨月且减一项",
+          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：12-2移回12-02归W13、12-3移到11-30，避免W12跨月且减一项\n变更 2026-11-30：字幕项 12-3 取消并入本项；歌词时间戳对齐成 LRC 算本步输入准备（工具或手敲均可），不再单列任务。",
           "scheduledDate": "2026-12-02",
           "dueDate": "2026-12-04",
           "output": "可发布的视频文件",
@@ -1629,19 +1631,6 @@
           "dependsOn": [
             "12-1"
           ]
-        },
-        {
-          "id": "12-3",
-          "track": "sound",
-          "text": "字幕：用你自己的 Qwen3-Subtitle-Studio",
-          "done": false,
-          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：12-2移回12-02归W13、12-3移到11-30，避免W12跨月且减一项",
-          "scheduledDate": "2026-11-30",
-          "dueDate": "2026-11-30",
-          "output": "已核对的字幕文件",
-          "optional": false,
-          "completedOn": null,
-          "evidence": []
         },
         {
           "id": "12-4",
@@ -1673,13 +1662,13 @@
           "id": "12-6",
           "track": "pub",
           "text": "commit 封面",
-          "done": false,
-          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：拆峰：commit 封面移到 11-23，与 11-5 的半成品 commit 一并提交\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：11-3回11-19白天（SV不扰民）、12-1与12-6移到11-30给W12减负",
+          "done": true,
+          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：拆峰：commit 封面移到 11-23，与 11-5 的半成品 commit 一并提交\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：11-3回11-19白天（SV不扰民）、12-1与12-6移到11-30给W12减负\ncommit f97a9db（12 个文件：文档 / JSON / 生成视图 / 脚本）；封面 png 与 jizura.mp4 按 notes.md 约定不入库",
           "scheduledDate": "2026-11-30",
           "dueDate": "2026-11-30",
           "output": "封面及说明的版本记录",
           "optional": false,
-          "completedOn": null,
+          "completedOn": "2026-12-01",
           "evidence": []
         },
         {
@@ -1709,8 +1698,7 @@
           "evidence": [],
           "dependsOn": [
             "13-0",
-            "12-2",
-            "12-3"
+            "12-2"
           ]
         },
         {
@@ -1849,10 +1837,12 @@
       "id": "lib",
       "text": "故障模式库 v0.1",
       "sub": "≥30 条，可检索",
-      "done": false,
-      "note": "",
-      "evidence": [],
-      "completedOn": null,
+      "done": true,
+      "note": "核验：data/faults.local.json 共 30 条真实故障（schema self-evolution/faults/v1）；tools/故障模式库.html 搜索可用（现象/报警码/根因/处理方式/排查路径，Ctrl+K）；公开 HTML 仍为空白壳，数据只在本地；12-03 的 13-1 照旧做分享前脱敏复核",
+      "evidence": [
+        "data/faults.local.json"
+      ],
+      "completedOn": "2026-11-29",
       "dueDate": "2026-12-05"
     },
     {
@@ -1958,13 +1948,18 @@
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
   ],
   "stats": {
-    "totalTasks": 96,
-    "doneTasks": 75,
-    "pct": 78,
-    "delivDone": 3,
+    "totalTasks": 95,
+    "doneTasks": 80,
+    "pct": 84,
+    "delivDone": 4,
     "delivTotal": 6
   },
   "_orphans": [],
@@ -2947,12 +2942,7 @@
       "day": 83,
       "date": "2026-11-28",
       "budgetMinutes": 280,
-      "actions": [
-        {
-          "taskId": "13-0",
-          "text": "最后混音 + 导出 + notes.md"
-        }
-      ]
+      "actions": []
     },
     {
       "day": 84,
@@ -2966,6 +2956,10 @@
         {
           "taskId": "11-6",
           "text": "阶段 3：听一首粤语歌，标出副歌第一句的调号，看「协音」"
+        },
+        {
+          "taskId": "13-0",
+          "text": "最后混音 + 导出 + notes.md"
         }
       ]
     },
@@ -2974,10 +2968,6 @@
       "date": "2026-11-30",
       "budgetMinutes": 25,
       "actions": [
-        {
-          "taskId": "12-3",
-          "text": "字幕：用你自己的 Qwen3-Subtitle-Studio"
-        },
         {
           "taskId": "12-1",
           "text": "封面：ComfyUI（MOSS-Image 出带字版 / Qwen-Image-2.1 修图）"
@@ -3001,7 +2991,7 @@
       "actions": [
         {
           "taskId": "12-2",
-          "text": "视频：JIZURA 黑底导出 + 剪映滤色垫图（kdenlive 不用装）"
+          "text": "视频：JIZURA 黑底导出（含歌词时间戳对齐）+ 剪映滤色垫图（kdenlive 不用装）"
         }
       ]
     },
@@ -3240,9 +3230,9 @@
       "unit": "词",
       "target": 80,
       "mode": "reported",
-      "count": 61,
-      "lastAddedOn": "2026-11-08",
-      "note": "墨墨新增 4 词\n今日新增 semiconductor、robot、doping/dopant、deposition 4 词（6→10）\n今日新增 etch、lithography、implant、yield 4 词（10→14）\n今日新增 vacuum / vacuum level / standard atmospheric pressure（真空技术处方当日术语）\n真空系统术语 9 词（roughing/pumping/vacuum line、outgassing、vacuum gauge、pirani/ionization gauge、capacitance manometer、full range gauge）\n新增 flange/filter/cold trap/gauge port/PVD/CVD/ALD/evaporation/sputtering/implant 共10词",
+      "count": 70,
+      "lastAddedOn": "2026-11-29",
+      "note": "墨墨新增 4 词\n今日新增 semiconductor、robot、doping/dopant、deposition 4 词（6→10）\n今日新增 etch、lithography、implant、yield 4 词（10→14）\n今日新增 vacuum / vacuum level / standard atmospheric pressure（真空技术处方当日术语）\n真空系统术语 9 词（roughing/pumping/vacuum line、outgassing、vacuum gauge、pirani/ionization gauge、capacitance manometer、full range gauge）\n新增 flange/filter/cold trap/gauge port/PVD/CVD/ALD/evaporation/sputtering/implant 共10词\n今日新增 9 词：diffusion、furnace、LPCVD、APCVD、PECVD、SACVD、ozone、throttle、APC（61→70）",
       "source": "manuals/半导体设备成长手册.md §2.6",
       "targetDue": "2026-12-05",
       "checkpoints": [
@@ -3616,6 +3606,26 @@
     },
     "2026-11-25": {
       "note": ""
+    },
+    "2026-11-26": {
+      "note": "把歌 #3 编到 20 小节（intro 4 + 动机 8 + 后段 8），并整理提交 11-5 半成品说明",
+      "minutes": 25
+    },
+    "2026-11-27": {
+      "note": "最低剂量 25 分钟（音乐线）",
+      "minutes": 25
+    },
+    "2026-11-28": {
+      "note": "墨墨 10 分钟 + 耳朵 15 分钟",
+      "minutes": 25
+    },
+    "2026-11-29": {
+      "note": "墨墨 10 分钟 + 耳朵 15 分钟",
+      "minutes": 25
+    },
+    "2026-11-30": {
+      "note": "本人报：今日 25 分钟已完成",
+      "minutes": 25
     }
   },
   "overrides": [
@@ -8135,6 +8145,287 @@
       "action": "checkin",
       "on": "2026-11-25",
       "summary": "2026-11-25"
+    },
+    {
+      "at": "2026-11-26T19:24:01+08:00",
+      "action": "done",
+      "ids": [
+        "11-5"
+      ],
+      "on": "2026-11-26",
+      "before": [
+        {
+          "id": "11-5",
+          "track": "pub",
+          "text": "commit 半成品（允许发半成品，这是反完美的训练）",
+          "done": false,
+          "note": "可与 12-6 合并为一次 commit：歌词 / 人声 / 编曲半成品说明 + 封面，同一次留言提交，不拆两次\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05",
+          "scheduledDate": "2026-11-26",
+          "dueDate": "2026-11-26",
+          "output": "可公开的半成品说明版本",
+          "optional": false,
+          "completedOn": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "at": "2026-11-26T19:24:05+08:00",
+      "action": "checkin",
+      "on": "2026-11-26",
+      "summary": "2026-11-26"
+    },
+    {
+      "at": "2026-11-27T23:53:20+08:00",
+      "action": "checkin",
+      "on": "2026-11-27",
+      "summary": "2026-11-27"
+    },
+    {
+      "at": "2026-11-27T23:54:11+08:00",
+      "action": "done",
+      "ids": [
+        "11-4"
+      ],
+      "on": "2026-11-27",
+      "before": [
+        {
+          "id": "11-4",
+          "track": "equip",
+          "text": "故障库 30 条 / 术语表 60 词",
+          "done": false,
+          "note": "本项已大半达标：术语表 61 已超 60 词要求，只剩故障 27 到 30 三条；用 fault add 逐条补，不整块占一天\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05",
+          "scheduledDate": "2026-11-29",
+          "dueDate": "2026-11-29",
+          "output": "真实故障 30 条；术语 60 词",
+          "optional": false,
+          "completedOn": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "at": "2026-11-28T22:32:42+08:00",
+      "action": "checkin",
+      "on": "2026-11-28",
+      "summary": "2026-11-28"
+    },
+    {
+      "at": "2026-11-28T22:32:43+08:00",
+      "action": "reschedule",
+      "ids": [
+        "13-0"
+      ],
+      "before": {
+        "id": "13-0",
+        "track": "sound",
+        "text": "最后混音 + 导出 + notes.md",
+        "done": false,
+        "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05",
+        "scheduledDate": "2026-11-28",
+        "dueDate": "2026-11-28",
+        "output": "歌 #3 工程、导出音频、notes.md ≥100 字",
+        "optional": false,
+        "completedOn": null,
+        "evidence": [],
+        "dependsOn": [
+          "12-0"
+        ]
+      },
+      "summary": "13-0 → 2026-11-29；11-28 当天没时间，本人确认顺延到 11-29"
+    },
+    {
+      "at": "2026-11-29T23:15:54+08:00",
+      "action": "checkin",
+      "on": "2026-11-29",
+      "summary": "2026-11-29"
+    },
+    {
+      "at": "2026-11-29T23:15:55+08:00",
+      "action": "note",
+      "ids": [
+        "13-0"
+      ]
+    },
+    {
+      "at": "2026-11-29T23:27:36+08:00",
+      "action": "done",
+      "ids": [
+        "13-0"
+      ],
+      "on": "2026-11-29",
+      "before": [
+        {
+          "id": "13-0",
+          "track": "sound",
+          "text": "最后混音 + 导出 + notes.md",
+          "done": false,
+          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：11-28 当天没时间，本人确认顺延到 11-29\n混音完成、已导出；notes.md 该段尚未补完（11-29）",
+          "scheduledDate": "2026-11-29",
+          "dueDate": "2026-11-29",
+          "output": "歌 #3 工程、导出音频、notes.md ≥100 字",
+          "optional": false,
+          "completedOn": null,
+          "evidence": [],
+          "dependsOn": [
+            "12-0"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T23:29:25+08:00",
+      "action": "week-note",
+      "summary": "W12"
+    },
+    {
+      "at": "2026-11-29T23:33:00+08:00",
+      "action": "done",
+      "ids": [
+        "lib"
+      ],
+      "on": "2026-11-29",
+      "before": [
+        {
+          "id": "lib",
+          "text": "故障模式库 v0.1",
+          "sub": "≥30 条，可检索",
+          "done": false,
+          "note": "",
+          "evidence": [],
+          "completedOn": null,
+          "dueDate": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T23:49:58+08:00",
+      "action": "accumulate",
+      "ids": [
+        "terms"
+      ],
+      "on": "2026-11-29",
+      "before": {
+        "id": "terms",
+        "text": "英语术语表",
+        "unit": "词",
+        "target": 80,
+        "mode": "reported",
+        "count": 61,
+        "lastAddedOn": "2026-11-08",
+        "note": "墨墨新增 4 词\n今日新增 semiconductor、robot、doping/dopant、deposition 4 词（6→10）\n今日新增 etch、lithography、implant、yield 4 词（10→14）\n今日新增 vacuum / vacuum level / standard atmospheric pressure（真空技术处方当日术语）\n真空系统术语 9 词（roughing/pumping/vacuum line、outgassing、vacuum gauge、pirani/ionization gauge、capacitance manometer、full range gauge）\n新增 flange/filter/cold trap/gauge port/PVD/CVD/ALD/evaporation/sputtering/implant 共10词",
+        "source": "manuals/半导体设备成长手册.md §2.6",
+        "targetDue": "2026-12-05",
+        "checkpoints": [
+          {
+            "count": 10,
+            "taskId": "2-5"
+          },
+          {
+            "count": 25,
+            "taskId": "3-3"
+          },
+          {
+            "count": 40,
+            "taskId": "4-4"
+          },
+          {
+            "count": 60,
+            "taskId": "11-4"
+          },
+          {
+            "count": 80,
+            "taskId": "12-4"
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-11-30T23:03:42+08:00",
+      "action": "remove",
+      "ids": [
+        "12-3"
+      ],
+      "before": {
+        "id": "12-3",
+        "track": "sound",
+        "text": "字幕：用你自己的 Qwen3-Subtitle-Studio",
+        "done": false,
+        "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：12-2移回12-02归W13、12-3移到11-30，避免W12跨月且减一项",
+        "scheduledDate": "2026-11-30",
+        "dueDate": "2026-11-30",
+        "output": "已核对的字幕文件",
+        "optional": false,
+        "completedOn": null,
+        "evidence": []
+      },
+      "summary": "本人 2026-11-30 确认：取消字幕独立任务 12-3，时间戳对齐并入 12-2（JIZURA 输入准备）"
+    },
+    {
+      "at": "2026-11-30T23:07:10+08:00",
+      "action": "note",
+      "ids": [
+        "12-1"
+      ]
+    },
+    {
+      "at": "2026-11-30T23:44:57+08:00",
+      "action": "note",
+      "ids": [
+        "12-1"
+      ]
+    },
+    {
+      "at": "2026-11-30T23:57:02+08:00",
+      "action": "checkin",
+      "on": "2026-11-30",
+      "summary": "2026-11-30"
+    },
+    {
+      "at": "2026-12-01T00:13:11+08:00",
+      "action": "done",
+      "ids": [
+        "12-1"
+      ],
+      "on": "2026-12-01",
+      "before": [
+        {
+          "id": "12-1",
+          "track": "sound",
+          "text": "封面：ComfyUI（MOSS-Image 出带字版 / Qwen-Image-2.1 修图）",
+          "done": false,
+          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n前置：方向与视觉以 music-log/03-buhaore/brief.md 为准（C 江湖毒舌，A 小调五声，人设=和气但不吃亏的茶馆掌柜；纸底木刻/年画一套主轴，不走夜景写实）。\n先出 4 张 16:9 无字候选定构图，再让 MOSS-Image 直接出带字版（字错用 Qwen-Image-2.1 局部改，退路是无字版后期叠字）；1:1 用 Qwen-Image-2.1 扩图派生，9:16 按竖版重生成。\n进展 2026-11-09：封面候选已出（纸底木刻风），未定稿；下一步从候选里挑最标准的一张存 _refs/ref-master.png 当母版。\n进展 2026-11-09：母版已定并存为 images/_refs/ref-master.png（即 cover-c）；后续 6 张歌词图 + 4 张空镜以它为参考图出一致风格。\n重排原因：拆峰：夜班前移后 W11 单周 7 项硬任务过挤；封面母版 11-09 已定，定稿与出图移到 11-23（仍在 11-24 硬截止前）\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：11-3回11-19白天（SV不扰民）、12-1与12-6移到11-30给W12减负\n封面文字 2026-11-30 定：主标「不好惹」（全片最大）+ 右下署名「何念生」，不加副标；位置右侧米白留白区，不叠第二枚印章；带字版删掉负词里的文字禁令与 no text\n封面字 2026-11-30 更正：不写「不好惹」主标，母版右下印章「不惹」即封面唯一字层（原位、不改字、不缩），右侧留白留画面，右下只加细楷署名「何念生」；理由：印章大字重复同一句话且抢焦点。带字版只用 Qwen 局部加 3 字署名，出错风险最低。",
+          "scheduledDate": "2026-11-30",
+          "dueDate": "2026-11-30",
+          "output": "封面图片",
+          "optional": false,
+          "completedOn": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T00:15:27+08:00",
+      "action": "done",
+      "ids": [
+        "12-6"
+      ],
+      "on": "2026-12-01",
+      "before": [
+        {
+          "id": "12-6",
+          "track": "pub",
+          "text": "commit 封面",
+          "done": false,
+          "note": "重排原因：夜班重排：制作链前移一周（11-25~12-01 夜班）\n重排原因：拆峰：commit 封面移到 11-23，与 11-5 的半成品 commit 一并提交\n重排原因：夜班提前为11-20~11-24（19号白天准备），本人2026-11-18确认搬移到11-25~11-29，保12-05\n重排原因：本人2026-11-18确认：11-3回11-19白天（SV不扰民）、12-1与12-6移到11-30给W12减负",
+          "scheduledDate": "2026-11-30",
+          "dueDate": "2026-11-30",
+          "output": "封面及说明的版本记录",
+          "optional": false,
+          "completedOn": null,
+          "evidence": []
+        }
+      ]
     }
   ]
 }

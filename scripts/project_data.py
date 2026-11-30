@@ -24,7 +24,7 @@ FAULT_SCHEMA = 'self-evolution/faults/v1'
 ID_RE = re.compile(r'^[A-Za-z0-9_-]+$')
 UNCHECKED = object()  # omitted expectation != explicit None (the file must not exist)
 MUSIC_RELEASE_IDS = frozenset(('4-5', '8-2', '13-2'))
-DEFAULT_EQ = ['立式炉管', '卧式炉管', '高温退火', 'RTA', '激光退火', 'PECVD', 'SACVD', '溅镀', '蒸镀', '离子注入', '其他']
+DEFAULT_EQ = ['立式炉管', '卧式炉管', '高温氧化/退火', 'RTP(RTA)', '激光退火', 'PECVD', 'SACVD', '溅镀', '蒸镀', '离子注入', '其他']
 DEFAULT_CAT = ['真空系统', '气体与化学输送', '温控与热工', 'RF与等离子体', '传片与自动化', '电气与控制', '激光系统', '量测与检测', '耗材与备件', '工艺相关', '软件与通信', '厂务动力', '其他']
 TEXT_FIELDS = ['title', 'date', 'eqType', 'eqModel', 'eqId', 'alarmCode', 'causeCategory', 'symptom', 'condition',
                'troubleshootPath', 'rootCause', 'rootCauseTag', 'action', 'prevention', 'links', 'notes']
