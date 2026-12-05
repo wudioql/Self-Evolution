@@ -221,11 +221,11 @@
     "totalWeeks": 14,
     "planSource": "progress/plan90.json",
     "stateOwner": "progress/plan90.json",
-    "updated": "2026-12-04T23:55:19+08:00",
+    "updated": "2026-12-05T20:12:06+08:00",
     "day90": "2026-12-05",
     "end": "2026-12-13",
     "timezone": "Asia/Shanghai",
-    "revision": 425,
+    "revision": 429,
     "calendarNote": "90 天是目标窗口；保留 14 周 / 98 天含缓冲与收尾，不把 Day 98 叫 Day 90。"
   },
   "tracks": {
@@ -1690,14 +1690,16 @@
           "id": "13-2",
           "track": "pub",
           "text": "🚀 歌 #3 公开发布",
-          "done": false,
+          "done": true,
           "note": "",
           "scheduledDate": "2026-12-04",
           "dueDate": "2026-12-05",
           "output": "歌 #3 公开链接 + 封面 / 视频 / 字幕",
           "optional": false,
-          "completedOn": null,
-          "evidence": [],
+          "completedOn": "2026-12-05",
+          "evidence": [
+            "https://www.bilibili.com/video/BV1TLkYz8Ezs/"
+          ],
           "dependsOn": [
             "13-0",
             "12-2"
@@ -1721,7 +1723,7 @@
           "track": "key",
           "text": "Day 90 验收：三首歌与设备交付；最重要的是至少完整走完一次闭环",
           "done": false,
-          "note": "",
+          "note": "2026-12-05 Day 90 验收：部分走通，14-3 暂不勾。\n走通的部分：扒带核对 → structure / chords / lyrics 都有产出 → 动机写旋律 → 编曲四层 → 混音导出 -15.7 LUFS → 封面 → 视频 → 发布（13-2 已勾，链接已记）。三首歌 #1 #2 #3 都有公开链接；设备侧故障库 30 条、帕累托图、术语表 80 词均已完成。\n差距（如实记，不美化）：\n- 旋律、词、主题三者不搭，唱起来别扭；这是内容问题不是技术问题，发布前已决定不返工\n- 后 8 小节段落身份（bridge / pre-chorus / outro）仍未定，靠偶然乐思接上\n- 混音没做 A/B 参考曲，EQ 与手动压缩都没动，全走自动链路；人声混响沿用自动结果\n- 好听元素清单 11/30，未达今日档位\n下一步：12-06 13-3 三首汇总发出去之后，再判定这次闭环算不算真的走通。",
           "scheduledDate": "2026-12-05",
           "dueDate": "2026-12-05",
           "output": "Day 90 验收笔记；未完成项如实记录",
@@ -1829,10 +1831,12 @@
       "id": "song3",
       "text": "歌 #3《不好惹》",
       "sub": "工程 + 导出音频 + 公开链接 + ≥100 字复盘；有封面 / 视频 / 字幕，你愿意转发给朋友",
-      "done": false,
-      "note": "",
-      "evidence": [],
-      "completedOn": null,
+      "done": true,
+      "note": "四件套已核验：工程 music-log/03-buhaore/motif/motif.song；导出 motif.wav / motif.mp3（-15.7 LUFS，约 44 秒）；复盘 notes.md（远超 100 字）；B 站公开链接。封面 cover-final-16x9.png、JIZURA 视频与字幕齐备；本人确认愿意转发给朋友。",
+      "evidence": [
+        "https://www.bilibili.com/video/BV1TLkYz8Ezs/"
+      ],
+      "completedOn": "2026-12-05",
       "dueDate": "2026-12-05"
     },
     {
@@ -1959,13 +1963,14 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "stats": {
     "totalTasks": 95,
-    "doneTasks": 84,
-    "pct": 88,
-    "delivDone": 5,
+    "doneTasks": 85,
+    "pct": 89,
+    "delivDone": 6,
     "delivTotal": 6
   },
   "_orphans": [],
@@ -3646,6 +3651,10 @@
       "minutes": 25
     },
     "2026-12-04": {
+      "note": "",
+      "minutes": 25
+    },
+    "2026-12-05": {
       "note": "",
       "minutes": 25
     }
@@ -8657,6 +8666,66 @@
           "evidence": []
         }
       ]
+    },
+    {
+      "at": "2026-12-05T20:09:44+08:00",
+      "action": "done",
+      "ids": [
+        "13-2"
+      ],
+      "on": "2026-12-05",
+      "before": [
+        {
+          "id": "13-2",
+          "track": "pub",
+          "text": "🚀 歌 #3 公开发布",
+          "done": false,
+          "note": "",
+          "scheduledDate": "2026-12-04",
+          "dueDate": "2026-12-05",
+          "output": "歌 #3 公开链接 + 封面 / 视频 / 字幕",
+          "optional": false,
+          "completedOn": null,
+          "evidence": [],
+          "dependsOn": [
+            "13-0",
+            "12-2"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T20:10:33+08:00",
+      "action": "done",
+      "ids": [
+        "song3"
+      ],
+      "on": "2026-12-05",
+      "before": [
+        {
+          "id": "song3",
+          "text": "歌 #3《不好惹》",
+          "sub": "工程 + 导出音频 + 公开链接 + ≥100 字复盘；有封面 / 视频 / 字幕，你愿意转发给朋友",
+          "done": false,
+          "note": "",
+          "evidence": [],
+          "completedOn": null,
+          "dueDate": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T20:10:40+08:00",
+      "action": "note",
+      "ids": [
+        "14-3"
+      ]
+    },
+    {
+      "at": "2026-12-05T20:12:06+08:00",
+      "action": "checkin",
+      "on": "2026-12-05",
+      "summary": "2026-12-05"
     }
   ]
 }
