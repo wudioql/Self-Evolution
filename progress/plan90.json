@@ -9,11 +9,11 @@
     "totalWeeks": 14,
     "planSource": "progress/plan90.json",
     "stateOwner": "progress/plan90.json",
-    "updated": "2026-12-05T20:12:06+08:00",
+    "updated": "2026-12-06T23:17:09+08:00",
     "day90": "2026-12-05",
     "end": "2026-12-13",
     "timezone": "Asia/Shanghai",
-    "revision": 429,
+    "revision": 430,
     "calendarNote": "90 天是目标窗口；保留 14 周 / 98 天含缓冲与收尾，不把 Day 98 叫 Day 90。"
   },
   "tracks": {
@@ -1752,7 +1752,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "stats": {
     "totalTasks": 95,
@@ -3445,6 +3446,9 @@
     "2026-12-05": {
       "note": "",
       "minutes": 25
+    },
+    "2026-12-06": {
+      "note": ""
     }
   },
   "overrides": [
@@ -8514,6 +8518,12 @@
       "action": "checkin",
       "on": "2026-12-05",
       "summary": "2026-12-05"
+    },
+    {
+      "at": "2026-12-06T23:17:09+08:00",
+      "action": "checkin",
+      "on": "2026-12-06",
+      "summary": "2026-12-06"
     }
   ]
 }
