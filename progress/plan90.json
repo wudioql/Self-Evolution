@@ -9,11 +9,11 @@
     "totalWeeks": 14,
     "planSource": "progress/plan90.json",
     "stateOwner": "progress/plan90.json",
-    "updated": "2026-12-07T23:43:23+08:00",
+    "updated": "2026-12-13T23:14:25+08:00",
     "day90": "2026-12-05",
     "end": "2026-12-13",
     "timezone": "Asia/Shanghai",
-    "revision": 436,
+    "revision": 446,
     "calendarNote": "90 天是目标窗口；保留 14 周 / 98 天含缓冲与收尾，不把 Day 98 叫 Day 90。"
   },
   "tracks": {
@@ -1540,53 +1540,61 @@
           "id": "14-0",
           "track": "key",
           "text": "写 REVIEW.md：14 周做了什么、卡在哪、发现了什么关于自己的事",
-          "done": false,
-          "note": "12-07 已完成 REVIEW.md 第 1 节：三首歌工程 / 导出 / 复盘 / 公开链接、设备四项交付、音韵挂靠产出已核对，未做出来的也如实列了一节。卡点与自我发现待 12-08 补\n12-07 提前写完第 2 节卡点与第 3 节自我发现，内容为本人当天口述整理；第 4 节三问（14-1）与第 5 节 Q1 去留（14-2）仍待补",
+          "done": true,
+          "note": "12-07 已完成 REVIEW.md 第 1 节：三首歌工程 / 导出 / 复盘 / 公开链接、设备四项交付、音韵挂靠产出已核对，未做出来的也如实列了一节。卡点与自我发现待 12-08 补\n12-07 提前写完第 2 节卡点与第 3 节自我发现，内容为本人当天口述整理；第 4 节三问（14-1）与第 5 节 Q1 去留（14-2）仍待补\n2026-12-13 归档：第1-6节定稿，未完成项处置写入第6节，备份核对 progress/.backups 5 个、data/.backups 5 个",
           "scheduledDate": "2026-12-07",
           "dueDate": "2026-12-13",
           "output": "REVIEW.md：真实成果、卡点和自我观察",
           "optional": false,
-          "completedOn": null,
-          "evidence": []
+          "completedOn": "2026-12-13",
+          "evidence": [
+            "REVIEW.md"
+          ]
         },
         {
           "id": "14-1",
           "track": "key",
           "text": "回答：①第一次完整做完一件事的感觉 ②声音主线要不要继续 ③改善项目有没有被看见",
-          "done": false,
-          "note": "",
+          "done": true,
+          "note": "三问已答：前两首复刻或降级还好，第三首原创没方向没干劲，结束反而是松了口气；声音线继续但放慢节奏；改善项目没被看见（提案未提交）。本人 2026-12-09 确认完成",
           "scheduledDate": "2026-12-09",
           "dueDate": "2026-12-10",
           "output": "REVIEW.md 三个问题的回答",
           "optional": false,
-          "completedOn": null,
-          "evidence": []
+          "completedOn": "2026-12-09",
+          "evidence": [
+            "REVIEW.md#4"
+          ]
         },
         {
           "id": "14-2",
           "track": "key",
           "text": "制定 2027 Q1 计划",
-          "done": false,
-          "note": "",
+          "done": true,
+          "note": "2026-12-13 定稿：换岗期只守暂停清单与底线三条，日级排期待北京培训后实测",
           "scheduledDate": "2026-12-11",
           "dueDate": "2026-12-13",
           "output": "2027 Q1 计划，主线与最低剂量明确",
           "optional": false,
-          "completedOn": null,
-          "evidence": []
+          "completedOn": "2026-12-13",
+          "evidence": [
+            "REVIEW.md#5"
+          ]
         },
         {
           "id": "14-4",
           "track": "ipa",
           "text": "收尾时决定 IPA / 音韵学是否延续到 2027 Q1",
-          "done": false,
-          "note": "",
+          "done": true,
+          "note": "本人 2026-12-10 确认：IPA / 音韵学延续到 2027 Q1，保留每周 1 次 15 分钟，跟日语歌词听读合并，不设目标；没进展就停",
           "scheduledDate": "2026-12-12",
           "dueDate": "2026-12-12",
           "output": "是否延续 IPA / 音韵学的决定",
           "optional": true,
-          "completedOn": null,
-          "evidence": []
+          "completedOn": "2026-12-10",
+          "evidence": [
+            "REVIEW.md#5"
+          ]
         }
       ],
       "title": "收尾复盘与 2027 Q1",
@@ -1758,12 +1766,18 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
   ],
   "stats": {
     "totalTasks": 95,
-    "doneTasks": 87,
-    "pct": 92,
+    "doneTasks": 91,
+    "pct": 96,
     "delivDone": 6,
     "delivTotal": 6
   },
@@ -3456,6 +3470,30 @@
       "note": ""
     },
     "2026-12-07": {
+      "note": "",
+      "minutes": 25
+    },
+    "2026-12-08": {
+      "note": "",
+      "minutes": 25
+    },
+    "2026-12-09": {
+      "note": "",
+      "minutes": 25
+    },
+    "2026-12-10": {
+      "note": "",
+      "minutes": 25
+    },
+    "2026-12-11": {
+      "note": "",
+      "minutes": 25
+    },
+    "2026-12-12": {
+      "note": "",
+      "minutes": 25
+    },
+    "2026-12-13": {
       "note": "",
       "minutes": 25
     }
@@ -8606,6 +8644,134 @@
       "ids": [
         "14-0"
       ]
+    },
+    {
+      "at": "2026-12-08T22:37:57+08:00",
+      "action": "checkin",
+      "on": "2026-12-08",
+      "summary": "2026-12-08"
+    },
+    {
+      "at": "2026-12-09T00:07:31+08:00",
+      "action": "done",
+      "ids": [
+        "14-1"
+      ],
+      "on": "2026-12-09",
+      "before": [
+        {
+          "id": "14-1",
+          "track": "key",
+          "text": "回答：①第一次完整做完一件事的感觉 ②声音主线要不要继续 ③改善项目有没有被看见",
+          "done": false,
+          "note": "",
+          "scheduledDate": "2026-12-09",
+          "dueDate": "2026-12-10",
+          "output": "REVIEW.md 三个问题的回答",
+          "optional": false,
+          "completedOn": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T23:42:46+08:00",
+      "action": "checkin",
+      "on": "2026-12-09",
+      "summary": "2026-12-09"
+    },
+    {
+      "at": "2026-12-10T23:25:15+08:00",
+      "action": "done",
+      "ids": [
+        "14-4"
+      ],
+      "on": "2026-12-10",
+      "before": [
+        {
+          "id": "14-4",
+          "track": "ipa",
+          "text": "收尾时决定 IPA / 音韵学是否延续到 2027 Q1",
+          "done": false,
+          "note": "",
+          "scheduledDate": "2026-12-12",
+          "dueDate": "2026-12-12",
+          "output": "是否延续 IPA / 音韵学的决定",
+          "optional": true,
+          "completedOn": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T23:25:19+08:00",
+      "action": "checkin",
+      "on": "2026-12-10",
+      "summary": "2026-12-10"
+    },
+    {
+      "at": "2026-12-12T18:20:01+08:00",
+      "action": "checkin",
+      "on": "2026-12-11",
+      "summary": "2026-12-11"
+    },
+    {
+      "at": "2026-12-12T18:20:01+08:00",
+      "action": "checkin",
+      "on": "2026-12-12",
+      "summary": "2026-12-12"
+    },
+    {
+      "at": "2026-12-13T23:14:21+08:00",
+      "action": "done",
+      "ids": [
+        "14-0"
+      ],
+      "on": "2026-12-13",
+      "before": [
+        {
+          "id": "14-0",
+          "track": "key",
+          "text": "写 REVIEW.md：14 周做了什么、卡在哪、发现了什么关于自己的事",
+          "done": false,
+          "note": "12-07 已完成 REVIEW.md 第 1 节：三首歌工程 / 导出 / 复盘 / 公开链接、设备四项交付、音韵挂靠产出已核对，未做出来的也如实列了一节。卡点与自我发现待 12-08 补\n12-07 提前写完第 2 节卡点与第 3 节自我发现，内容为本人当天口述整理；第 4 节三问（14-1）与第 5 节 Q1 去留（14-2）仍待补",
+          "scheduledDate": "2026-12-07",
+          "dueDate": "2026-12-13",
+          "output": "REVIEW.md：真实成果、卡点和自我观察",
+          "optional": false,
+          "completedOn": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T23:14:22+08:00",
+      "action": "done",
+      "ids": [
+        "14-2"
+      ],
+      "on": "2026-12-13",
+      "before": [
+        {
+          "id": "14-2",
+          "track": "key",
+          "text": "制定 2027 Q1 计划",
+          "done": false,
+          "note": "",
+          "scheduledDate": "2026-12-11",
+          "dueDate": "2026-12-13",
+          "output": "2027 Q1 计划，主线与最低剂量明确",
+          "optional": false,
+          "completedOn": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T23:14:25+08:00",
+      "action": "checkin",
+      "on": "2026-12-13",
+      "summary": "2026-12-13"
     }
   ]
 }
